@@ -1,0 +1,29 @@
+# ---- data that must never be published -------------------------------------
+data/*
+!data/README.md
+!data/metadata_example.csv
+
+# reads, references, clinical files
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.xlsx
+*.xls
+
+# ---- analysis output --------------------------------------------------------
+results/
+ASVs*.csv
+ASVs.fa
+*.rds
+
+# ---- R / RStudio ------------------------------------------------------------
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.Renviron
+.Rprofile
+
+# ---- system -----------------------------------------------------------------
+.DS_Store
+Thumbs.db
