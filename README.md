@@ -69,8 +69,7 @@ Holmes 2013), vegan (Oksanen et al.) and MaAsLin2 (Mallick et al. 2021).
 
 ## Author
 
-Kathley Azevedo - Programa de Pos-graduacao em Biociencias e Biotecnologia Aplicadas a
-Farmacia, FCFRP/USP.
+Kathley Azevedo - Mestranda em Bioinformatica 
 
 ## License
 
